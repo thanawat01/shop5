@@ -1,0 +1,7 @@
+{
+  "name": "promptpay-testqr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "เว็บร้านค้าทดสอบ + API สร้าง QR พร้อมเพย์ (หมดอายุ 10 นาที)",
+  "engines": { "node": ">=18" }
+}

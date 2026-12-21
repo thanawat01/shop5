@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrailPeak Outdoor — ร้านค้าทดสอบ PromptPay QR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="test-banner">🧪 โหมดทดสอบ (TEST MODE) — ห้ามกดยืนยันโอนเงินจริงในแอปธนาคาร</div>
+
+  <header class="topbar" id="siteHeader">
+    <a class="brand" href="#"><span class="logo">⛰️</span> TRAILPEAK <small>OUTDOOR</small></a>
+    <nav class="nav">
+      <a href="#" data-go="shop">หน้าแรก</a>
+      <a href="#shop" data-go="shop">ร้านค้า</a>
+      <a href="#" data-open-cart>ตะกร้า</a>
+      <a href="#checkout" data-go="checkout">ชำระเงิน</a>
+    </nav>
+    <div class="top-actions">
+      <input type="search" id="search" placeholder="ค้นหาสินค้า..." />
+      <button class="cart-btn" data-open-cart aria-label="ตะกร้าสินค้า">🛒 <span class="badge" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <!-- ================= หน้าร้าน ================= -->
+  <div id="viewShop" class="view">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <span class="eyebrow">WELCOME</span>
+        <h1>ออกไปผจญภัย<br/>กับอุปกรณ์ที่ไว้ใจได้</h1>
+        <p>อุปกรณ์แคมป์ปิ้ง เดินป่า กีฬาทางน้ำ และอิเล็กทรอนิกส์ ชำระง่ายด้วย QR พร้อมเพย์</p>
+        <a class="btn accent" href="#shop">ช้อปเลย →</a>
+      </div>
+    </section>
+
+    <section class="features container">
+      <div class="feature"><span>🚚</span><b>จัดส่งหลายช่องทาง</b><small>เลือกขนส่งได้ตามสะดวก</small></div>
+      <div class="feature"><span>🔒</span><b>ชำระเงินปลอดภัย</b><small>QR PromptPay หมดอายุใน 10 นาที</small></div>
+      <div class="feature"><span>✉️</span><b>ช่วยเหลือคำสั่งซื้อ</b><small>ติดต่อทางอีเมลได้ทุกวัน</small></div>
+      <div class="feature"><span>↩️</span><b>เปลี่ยนสินค้าได้</b><small>ภายใน 7 วันหลังได้รับ</small></div>
+    </section>
+
+    <main class="container" id="shop">
+      <h2 class="section-title">คอลเลกชันแนะนำ</h2>
+      <div class="collections">
+        <button class="collection" data-cat="camping" style="--c1:#2f5d3a;--c2:#4f8a5b"><span>🏕️</span><b>แคมป์ปิ้ง / เดินป่า</b><small>ดูคอลเลกชัน →</small></button>
+        <button class="collection" data-cat="water" style="--c1:#155e75;--c2:#2a9bb7"><span>🛶</span><b>อุปกรณ์ทางน้ำ</b><small>ดูคอลเลกชัน →</small></button>
+        <button class="collection" data-cat="electronics" style="--c1:#3b3363;--c2:#6656a8"><span>🔋</span><b>อิเล็กทรอนิกส์</b><small>ดูคอลเลกชัน →</small></button>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-cat="all">ทั้งหมด</button>
+        <button class="chip" data-cat="camping">แคมป์ปิ้ง</button>
+        <button class="chip" data-cat="water">ทางน้ำ</button>
+        <button class="chip" data-cat="electronics">อิเล็กทรอนิกส์</button>
+      </div>
+
+      <h2 class="section-title" id="newTitle">สินค้ามาใหม่</h2>
+      <section class="grid" id="gridNew"></section>
+      <h2 class="section-title" id="bestTitle">สินค้าขายดี</h2>
+      <section class="grid" id="gridBest"></section>
+      <p class="empty hidden" id="noResult">ไม่พบสินค้าที่ค้นหา</p>
+    </main>
+
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-pics"><div>🏔️</div><div>🌲</div></div>
+        <div>
+          <span class="eyebrow dark">ABOUT US</span>
+          <h2>เราคือคนรักการเดินทาง</h2>
+          <p>เราคัดอุปกรณ์ที่ทนทาน ใช้งานจริงในป่า บนภูเขา และในน้ำ เพื่อให้ทุกทริปของคุณปลอดภัยและสนุกขึ้น</p>
+          <h3>คำมั่นของเรา</h3>
+          <p>สินค้าตรงปก แพ็กอย่างดี และตอบทุกคำถามด้วยความเต็มใจ</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= Checkout ================= -->
+  <div id="viewCheckout" class="view hidden">
+    <div class="page-head container">
+      <h1>CHECKOUT</h1>
+      <div class="crumb"><a href="#" data-go="shop">HOME</a> / CHECKOUT</div>
+    </div>
+    <form class="container checkout" id="checkoutForm" novalidate>
+      <div class="co-box">
+        <h3>BILLING DETAILS</h3>
+        <div class="fgrid">
+          <label>ชื่อ <i>*</i><input name="first" required placeholder="ชื่อ" /></label>
+          <label>นามสกุล <i>*</i><input name="last" required placeholder="นามสกุล" /></label>
+          <label class="full">ชื่อบริษัท (ไม่บังคับ)<input name="company" placeholder="ชื่อบริษัท" /></label>
+          <label class="full">ประเทศ<b class="static">Thailand</b></label>
+          <label class="full">ที่อยู่ <i>*</i><input name="address" required placeholder="บ้านเลขที่ ถนน" /></label>
+          <label class="full"><input name="address2" placeholder="อาคาร ห้อง ชั้น (ไม่บังคับ)" /></label>
+          <label class="full">เขต / อำเภอ <i>*</i><input name="city" required /></label>
+          <label class="full">จังหวัด <i>*</i>
+            <select name="province" required id="provinceSel"></select>
+          </label>
+          <label class="full">รหัสไปรษณีย์ <i>*</i><input name="zip" required inputmode="numeric" pattern="\d{5}" maxlength="5" /></label>
+          <label class="full">เบอร์โทร <i>*</i><input name="phone" required inputmode="tel" pattern="0\d{8,9}" placeholder="เบอร์โทร" /></label>
+          <label class="full">อีเมล <i>*</i><input name="email" type="email" required placeholder="อีเมล" /></label>
+        </div>
+        <label class="full note">หมายเหตุคำสั่งซื้อ (ไม่บังคับ)<textarea name="note" rows="3" placeholder="เช่น ฝากไว้ที่ป้อม รปภ."></textarea></label>
+      </div>
+
+      <div class="co-side">
+        <div class="co-box">
+          <h3>YOUR ORDER</h3>
+          <table class="order-table">
+            <thead><tr><th>สินค้า</th><th>ราคารวม</th></tr></thead>
+            <tbody id="coItems"></tbody>
+            <tfoot>
+              <tr><th>ยอดสินค้า</th><td id="coSubtotal">฿0.00</td></tr>
+              <tr><th>การจัดส่ง</th><td><ul class="ship-list" id="shipList"></ul></td></tr>
+              <tr class="grand"><th>ยอดรวม</th><td id="coTotal">฿0.00</td></tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="co-box">
+          <ul class="pay-methods">
+            <li><label><input type="radio" name="pay" value="bank" /> โอนเงินผ่านบัญชีธนาคาร</label>
+              <p class="pm-desc">โอนเข้าบัญชีร้านโดยใช้เลขคำสั่งซื้อเป็นข้อมูลอ้างอิง ร้านจะจัดส่งเมื่อได้รับยอดแล้ว</p></li>
+            <li><label><input type="radio" name="pay" value="cod" /> เก็บเงินปลายทาง</label>
+              <p class="pm-desc">ชำระเงินสดเมื่อได้รับสินค้า</p></li>
+            <li><label><input type="radio" name="pay" value="qr" checked /> Pay with QR Cash</label>
+              <div class="pm-desc">
+                <div class="tqr-banner" aria-label="Thai QR Payment">
+                  <svg viewBox="0 0 40 40" class="tqr-mark"><rect x="3" y="3" width="34" height="34" rx="8" fill="none" stroke="#fff" stroke-width="5"/><rect x="14" y="14" width="12" height="12" fill="#fff"/><path d="M22 22 L38 38 L22 38 Z" fill="#00a99d"/></svg>
+                  <span>THAI QR<br/>PAYMENT</span>
+                </div>
+                <p>ชำระเงินผ่าน Payment Gateway ด้วย QR พร้อมเพย์ (โหมดทดสอบ)</p>
+              </div></li>
+          </ul>
+          <p class="privacy">ข้อมูลส่วนตัวของคุณจะถูกใช้เพื่อดำเนินการคำสั่งซื้อนี้เท่านั้น</p>
+          <button type="submit" class="btn place-order" id="placeOrder">PLACE ORDER</button>
+          <p class="form-err hidden" id="formErr"></p>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- ================= Payment Gateway ================= -->
+  <div id="viewGateway" class="view hidden">
+    <div class="gw">
+      <div class="gw-top">
+        <div class="gw-brand">🔐 Secure Payment Gateway <span class="mode-chip">TEST</span></div>
+        <div class="gw-merchant" id="gwMerchant"></div>
+      </div>
+
+      <div class="gw-body">
+        <div class="gw-info">
+          <h2>รายละเอียดการชำระเงิน</h2>
+          <dl>
+            <dt>ร้านค้า</dt><dd id="gwMerchant2"></dd>
+            <dt>เลขที่คำสั่งซื้อ</dt><dd id="gwOrder"></dd>
+            <dt>วันที่</dt><dd id="gwDate"></dd>
+            <dt>ช่องทาง</dt><dd>Thai QR Payment (PromptPay)</dd>
+          </dl>
+          <div class="gw-amount"><span>ยอดชำระ</span><b id="gwAmount">฿0.00</b></div>
+          <ol class="gw-steps">
+            <li>เปิดแอปธนาคารบนมือถือ</li>
+            <li>เลือกเมนู “สแกน QR”</li>
+            <li>สแกน QR และตรวจสอบยอดเงิน</li>
+            <li>ยืนยันการชำระเงินภายในเวลาที่กำหนด</li>
+          </ol>
+        </div>
+
+        <div class="tqr-card" id="tqrCard">
+          <div class="tqr-head">
+            <svg viewBox="0 0 40 40" class="tqr-mark"><rect x="3" y="3" width="34" height="34" rx="8" fill="none" stroke="#fff" stroke-width="5"/><rect x="14" y="14" width="12" height="12" fill="#fff"/><path d="M22 22 L38 38 L22 38 Z" fill="#00a99d"/></svg>
+            <span>THAI QR<br/>PAYMENT</span>
+          </div>
+          <div class="pp-logo"><span class="pp-prompt">Prompt</span><span class="pp-pay">Pay</span></div>
+          <div class="tqr-qr">
+            <div id="qrBox"></div>
+            <div class="qr-center"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="7" fill="#0e3b66"/><rect x="7" y="7" width="26" height="26" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/><rect x="16" y="16" width="8" height="8" fill="#fff"/><path d="M21 21 L33 33 L21 33 Z" fill="#00a99d"/></svg></div>
+            <div class="qr-expired hidden" id="qrExpired">
+              <b>QR Code หมดอายุแล้ว</b>
+              <small>กรุณาทำรายการใหม่</small>
+            </div>
+          </div>
+          <div class="tqr-merchant" id="tqrMerchant"></div>
+          <div class="tqr-id">PromptPay ID: <span id="ppId"></span></div>
+          <div class="tqr-amount" id="tqrAmount">฿0.00</div>
+          <div class="tqr-timer" id="timerWrap">QR Code จะหมดอายุใน <b id="countdown">10:00</b></div>
+          <div class="progress"><div id="progressBar"></div></div>
+          <div class="tqr-status" id="gwStatus"><span class="dot"></span> รอการชำระเงิน...</div>
+        </div>
+      </div>
+
+      <div class="gw-actions">
+        <button class="btn success" id="simulateBtn">✅ จำลองการชำระเงินสำเร็จ (Test)</button>
+        <button class="btn ghost" id="copyPayload">คัดลอก Payload</button>
+        <button class="btn ghost" id="regenBtn">สร้าง QR ใหม่</button>
+        <button class="btn ghost" id="cancelPay">ยกเลิกและกลับไปที่ร้าน</button>
+      </div>
+      <p class="hint">QR นี้สร้างตามมาตรฐานพร้อมเพย์จริง แอปธนาคารจะสแกนอ่านได้ — <b>ห้ามกดยืนยันโอน</b> ใช้ปุ่มจำลองแทน · <span id="apiNote"></span></p>
+    </div>
+  </div>
+
+  <!-- ================= Order received ================= -->
+  <div id="viewThanks" class="view hidden">
+    <div class="container thanks">
+      <div class="big-icon ok" id="thanksIcon">✓</div>
+      <h1 id="thanksTitle">ขอบคุณ คำสั่งซื้อของคุณได้รับแล้ว</h1>
+      <ul class="thanks-meta">
+        <li>เลขที่คำสั่งซื้อ<b id="tOrder"></b></li>
+        <li>วันที่<b id="tDate"></b></li>
+        <li>ยอดรวม<b id="tAmount"></b></li>
+        <li>วิธีชำระเงิน<b id="tMethod"></b></li>
+      </ul>
+      <p id="tNote"></p>
+      <button class="btn accent" data-go="shop">กลับไปช้อปต่อ</button>
+    </div>
+  </div>
+
+  <!-- ตะกร้า -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>ตะกร้าสินค้า</h2>
+      <button class="icon-btn" data-close="cartDrawer" aria-label="ปิด">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total-row"><span>ยอดสินค้า</span><b id="cartTotal">฿0.00</b></div>
+      <button class="btn place-order block" id="checkoutBtn" disabled>ไปหน้าชำระเงิน</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <footer class="footer" id="siteFooter">
+    <div class="container foot-grid">
+      <div><div class="brand light">⛰️ TRAILPEAK</div><p>อีเมล: support@example.com</p></div>
+      <div><b>เมนู</b><a href="#" data-go="shop">หน้าแรก</a><a href="#shop" data-go="shop">ร้านค้า</a><a href="#checkout" data-go="checkout">ชำระเงิน</a></div>
+      <div><b>ช่องทางชำระเงิน</b><span class="pp-badge">THAI QR PAYMENT</span></div>
+    </div>
+    <div class="copy">© 2026 TrailPeak Outdoor — เว็บไซต์ทดสอบระบบชำระเงิน</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="vendor/qrcode-generator.js"></script>
+  <script src="promptpay.js"></script>
+  <script src="products.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>
