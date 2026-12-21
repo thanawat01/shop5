@@ -31,6 +31,6 @@
     { id: 'spx', name: 'Shopee Express', price: 4 },
     { id: 'dhl', name: 'DHL', price: 5 }
   ];
-  list.merchantName = 'TRAILPEAK OUTDOOR (TEST)';
+  list.merchantName = 'shop 5 (TEST)';
   return list;
 });
