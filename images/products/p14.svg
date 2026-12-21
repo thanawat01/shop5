@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs><radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="fold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+<rect width="800" height="800" fill="#f1f3f5"/>
+<ellipse cx="400" cy="690" rx="250" ry="26" fill="url(#sh)"/>
+<rect x="250" y="360" width="300" height="290" rx="16" fill="#e8505b"/><rect x="230" y="300" width="340" height="80" rx="14" fill="#f26d76"/>
+<rect x="380" y="300" width="40" height="350" fill="#ffd84d"/><path d="M400 300 C330 210 280 270 330 300Z M400 300 C470 210 520 270 470 300Z" fill="#ffd84d" stroke="#e0ad00" stroke-width="5"/>
+<text x="400" y="540" font-family="Arial,sans-serif" font-weight="700" font-size="54" text-anchor="middle" fill="#fff">TEST</text></svg>

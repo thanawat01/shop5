@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs><radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="fold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+<rect width="800" height="800" fill="#f1f3f5"/><rect width="800" height="800" fill="#f2e3d3"/><circle cx="660" cy="140" r="220" fill="#d9a441" opacity=".5"/><circle cx="90" cy="720" r="170" fill="#d9a441" opacity=".35"/>
+<ellipse cx="400" cy="690" rx="250" ry="26" fill="url(#sh)"/>
+<g transform="rotate(-30 400 420)"><rect x="180" y="380" width="440" height="90" rx="45" fill="#9aa3ad"/><rect x="180" y="380" width="440" height="40" rx="20" fill="#c3c9d0"/>
+<circle cx="240" cy="425" r="30" fill="#f1f3f5"/><path d="M214 425 a26 26 0 0 1 52 0" fill="#f1f3f5"/><rect x="560" y="415" width="40" height="20" rx="10" fill="#f1f3f5"/>
+<text x="420" y="438" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#4a4f57" text-anchor="middle">Somchai</text></g></svg>
